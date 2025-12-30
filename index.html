@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaunaFrame | Wildlife Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FaunaFrame 🌿</div>
+        <p class="subtitle">Curated Wildlife Photography</p>
+    </header>
+
+    <nav class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cat">Cats</button>
+        <button class="filter-btn" data-filter="dog">Dogs</button>
+        <button class="filter-btn" data-filter="bird">Birds</button>
+    </nav>
+
+    <main id="gallery-grid">
+        <!-- Images will be injected here by JS -->
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="hidden">
+        <div class="lightbox-content">
+            <span id="close-btn">&times;</span>
+            <img id="lightbox-img" src="" alt="Full size">
+            <div id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
